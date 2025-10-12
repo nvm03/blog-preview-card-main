@@ -56,6 +56,10 @@ img{
     font-size: 12px;
     color: hsl(0, 0%, 7%);
 }
+.btn:hover{
+    cursor: pointer;
+    color: hsl(47, 88%, 63%);
+}
 .about{
     font-family: Figtree;
     font-weight: 500;
