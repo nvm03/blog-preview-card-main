@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@500&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">  
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <title>Frontend Mentor | Blog preview card</title>
 </head>
@@ -12,15 +16,14 @@
   <div class="container">
     <div class="main-wrapper">
       <img src="C:\Users\stasr\Desktop\development\blog-preview-card-main\assets\images\illustration-article.svg" alt="illustration-article" width="336px" height="200px">
-      <p>Learning</p>
-
-      <p>Published 21 Dec 2023</p>
-
-      <h1>HTML & CSS foundations</h1>
-
-      <p>These languages are the backbone of every website, defining structure, content, and presentation.</p>
-
-      <p>Greg Hooper</p>
+      <p class="learn">Learning</p>
+      <p class="publish">Published 21 Dec 2023</p>
+      <a href="#" class="btn"><h1>HTML & CSS foundations</h1></a>
+      <p class="about">These languages are the backbone of every website, defining structure, content, and presentation.</p>
+      <div class="author">
+        <img src="assets\images\image-avatar.webp" alt="author" width="32px" height="32px">
+        <p class="author-name">Greg Hooper</p>
+      </div>
     </div>
   </div>
   

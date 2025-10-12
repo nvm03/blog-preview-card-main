@@ -30,3 +30,48 @@ img{
     flex-direction: column;
     justify-content: space-evenly;
 }
+.learn{
+    background-color: hsl(47, 88%, 63%);
+    height: 29px;
+    width: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-family: Figtree;
+    font-weight: 800;
+    font-size: 14px;
+    color: hsl(0, 0%, 7%);
+}
+.publish{
+    font-family: Figtree;
+    font-weight: 500;
+    color: hsl(0, 0%, 7%);
+}
+.btn{
+    width: 336px;
+    text-decoration: none;
+    font-family: Figtree;
+    font-weight: 800;
+    font-size: 12px;
+    color: hsl(0, 0%, 7%);
+}
+.about{
+    font-family: Figtree;
+    font-weight: 500;
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+}
+.author{
+    display: flex;
+    align-items: center;
+}
+.author img{
+    margin-right: 12px;
+}
+.author-name{
+    font-family: Figtree;
+    font-weight: 800;
+    font-size: 14px;
+    color: hsl(0, 0%, 7%);
+}
